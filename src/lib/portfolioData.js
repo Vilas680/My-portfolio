@@ -24,7 +24,7 @@ export const aboutText =
   "Computer Science graduate passionate about Cybersecurity, Vulnerability Assessment and Penetration Testing. Interested in identifying security vulnerabilities and securing web applications through practical security testing.";
 
 export const aboutHighlights = [
-  { label: "CERT-In Hall of Fame", detail: "Recognised by the Government of India" },
+  { label: "CERT-In Hall of Frame", detail: "Recognised by the Government of India" },
   { label: "VAPT Trainee", detail: "Connecting Whizztech, 2026" },
   { label: "CCNA", detail: "Networking, currently learning" },
 ];
