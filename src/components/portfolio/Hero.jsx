@@ -83,8 +83,8 @@ export default function Hero() {
           <Reveal delay={250}>
             <div className="mt-9 flex flex-wrap items-center gap-3">
               <a
-                href="/Vilas Bamanavat Resume.1.pdf"
-                download="Vilas Bamanavat Resume.1.pdf"
+                href="/Vilas Bamanavat Resume1.pdf"
+                download="Vilas Bamanavat Resume1.pdf"
                 className="btn-neon"
               >
                 <Download size={16} />
